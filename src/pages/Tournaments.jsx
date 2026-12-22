@@ -253,7 +253,7 @@ export function SpringInvitational() {
 
       {/* ================= STATS BAND ================= */}
       <div className="inv-stats">
-        <div className="inv-stats-inner" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
+        <div className="inv-stats-inner inv-stats-3col">
           <div className="inv-stat">
             <strong>8</strong>
             <span>Divisions</span>
