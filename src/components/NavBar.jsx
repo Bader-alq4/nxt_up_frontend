@@ -35,9 +35,10 @@ export default function NavBar() {
 
   const clubTeamsSubmenu = [
     { label: 'Club Teams Overview', to: '/ClubTeams' },
-    { label: 'Fall 2026 Boys', to: '/ClubTeams/Fall-Boys' },
-    { label: 'Fall 2026 Girls', to: '/ClubTeams/Fall-Girls' },
-    { label: 'Fall 2026 Tryouts', to: '/ClubTeams/Fall-Tryouts' },
+    { label: 'Spring 2027 Boys', to: '/ClubTeams/Spring-Boys' },
+    { label: 'Spring 2027 Girls', to: '/ClubTeams/Spring-Girls' },
+    { label: 'Spring 2027 Tryouts', to: '/ClubTeams/Spring-Tryouts' },
+    { label: '2027 Circuit Teams', to: '/ClubTeams/Circuit-Teams' },
   ];
 
   const winterSubmenu = [

@@ -4,47 +4,17 @@ import '../css_files/Events.css';
 const events = [
   {
     id: 1,
-    title: 'Girls ID Camp 1',
+    title: 'Girls Tryouts',
     datetimes: [
-      'August 5, 2026 • U15–U18: 6:30 PM – 8:00 PM @ Legacy Athletics, Court 1'
+      'January 16 & January 23, 2027 • U13–U18: 6:00 PM – 7:30 PM @ Commonwealth Community Recreation Centre'
     ],
   },
   {
     id: 2,
-    title: 'Girls ID Camp 2',
+    title: 'Boys Tryouts',
     datetimes: [
-      'August 8, 2026 • U15–U18: 12:00 PM – 2:00 PM @ The Meadows Rec Centre, West Gym'
-    ],
-  },
-  {
-    id: 3,
-    title: 'Boys ID Camp 1',
-    datetimes: [
-      'August 8, 2026 • U13/U14/U15: 4:00 PM – 6:00 PM @ Dr Anne Anderson Community Centre',
-      'August 8, 2026 • U16/U17/U18: 6:15 PM – 8:15 PM @ Dr Anne Anderson Community Centre'
-    ],
-  },
-  {
-    id: 4,
-    title: 'Boys ID Camp 2',
-    datetimes: [
-      'August 12, 2026 • U13/U14/U15: 6:00 PM – 7:30 PM @ Saville Community Sports Centre, Gym 3',
-      'August 12, 2026 • U16/U17/U18: 7:30 PM – 9:00 PM @ Saville Community Sports Centre, Gym 3'
-    ],
-  },
-  {
-    id: 5,
-    title: 'Girls Final Tryout · Invitation Only',
-    datetimes: [
-      'August 15, 2026 • 11:00 AM – 1:00 PM @ Central Lions Gymnasium'
-    ],
-  },
-  {
-    id: 6,
-    title: 'Boys Final Tryout · Invitation Only',
-    datetimes: [
-      'August 15, 2026 • U13/U14/U15: 3:00 PM – 5:00 PM @ Saville Community Sports Centre, Gym 3',
-      'August 15, 2026 • U16/U17/U18: 5:00 PM – 7:00 PM @ Saville Community Sports Centre, Gym 3'
+      'January 16 & January 23, 2027 • U13–U15: 7:30 PM – 9:00 PM @ Commonwealth Community Recreation Centre',
+      'January 17 & January 24, 2027 • U16–U18: 4:00 PM – 6:00 PM @ Central Lions Recreation Centre'
     ],
   },
 ];

@@ -8,12 +8,12 @@ const infoItems = [
   {
     image: 'https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_700/v1767375694/tournaments_zjucif.jpg',
     title: 'Boys Club Teams',
-    link: '/ClubTeams/Fall-Boys',
+    link: '/ClubTeams/Spring-Boys',
   },
   {
     image: 'https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_700/v1767375627/camps_rgyuvf.jpg',
     title: 'Girls Club Teams',
-    link: '/ClubTeams/Fall-Girls',
+    link: '/ClubTeams/Spring-Girls',
   },
   {
     image: 'https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_700/v1767375694/spring_bkozur.jpg',

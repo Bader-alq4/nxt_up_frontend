@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import '../css_files/StickyRegister.css';
 
-const REGISTRATION_URL = 'https://registration.teamsnap.com/form/69129';
+const REGISTRATION_URL = 'https://registration.teamsnap.com/form/92081';
 
 export default function StickyRegister({
-  label = 'Fall 2026 Tryouts',
+  label = 'Spring 2027 Tryouts',
   note = 'Evaluation Fee $20',
   // The page's own register button. The sticky bar hides as soon as this
   // scrolls into view, so the two never appear on screen together.

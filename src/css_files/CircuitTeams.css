@@ -1,0 +1,799 @@
+/* ==========================================================
+   2027 CIRCUIT TEAMS
+   Flagship / elite-pathway editorial design, in the same
+   family as the Fall Invitational page: sharp corners,
+   hairline rules, mono accents, full-bleed photography.
+========================================================== */
+
+.circuit-page {
+  background: #ffffff;
+  color: #111;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif;
+}
+
+.circuit-mono {
+  font-family: 'Courier New', monospace;
+}
+
+/* ================= HERO ================= */
+.circuit-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: stretch;
+}
+
+.circuit-hero-inner {
+  padding: 5rem 1.5rem 4rem;
+  max-width: 620px;
+  margin-left: auto;
+  width: 100%;
+}
+
+.circuit-eyebrow {
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #666;
+  margin: 0 0 1.25rem;
+}
+
+.circuit-title {
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  margin: 0 0 1.5rem;
+}
+
+.circuit-title span {
+  display: block;
+}
+
+@supports ((-webkit-text-stroke: 2px #111) and (paint-order: stroke fill)) {
+  .circuit-title .circuit-title-outline {
+    color: #ffffff;
+    -webkit-text-stroke: 1.5px #111;
+    paint-order: stroke fill;
+  }
+}
+
+.circuit-hero-lead {
+  max-width: 540px;
+  margin: 0 0 2.5rem;
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  line-height: 1.6;
+  color: #444;
+}
+
+.circuit-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  border-top: 1px solid #111;
+  border-bottom: 1px solid #111;
+}
+
+.circuit-hero-meta > div {
+  flex: 1 1 150px;
+  padding: 1.1rem 1.5rem 1.1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.circuit-hero-meta > div + div {
+  padding-left: 1.5rem;
+  border-left: 1px solid #e5e5e5;
+}
+
+.circuit-meta-label {
+  font-family: 'Courier New', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #999;
+}
+
+.circuit-hero-meta > div > span:last-child {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Dark photo panel */
+.circuit-hero-photo {
+  position: relative;
+  background: #0d0d0f;
+  min-height: 420px;
+  max-height: 560px;
+  padding: 1.5rem;
+}
+
+.circuit-hero-photo-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.circuit-hero-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  display: block;
+  filter: contrast(1.08) brightness(0.92) saturate(0.95);
+}
+
+.circuit-hero-photo-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(13, 13, 15, 0.1) 0%, transparent 32%),
+    linear-gradient(0deg, rgba(13, 13, 15, 0.78) 0%, transparent 46%);
+  pointer-events: none;
+}
+
+.circuit-hero-tag {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: #111;
+  color: #fff;
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.9rem 1.5rem;
+}
+
+/* ================= TICKER ================= */
+.circuit-ticker {
+  background: #111;
+  color: #fff;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 0.85rem 0;
+}
+
+.circuit-ticker-track {
+  display: inline-flex;
+  gap: 3rem;
+  padding-right: 3rem;
+  animation: circuit-scroll 36s linear infinite;
+}
+
+.circuit-ticker span {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@keyframes circuit-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .circuit-ticker-track {
+    animation: none;
+  }
+}
+
+/* ================= STATEMENT ================= */
+.circuit-statement {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem 1rem;
+}
+
+.circuit-statement-eyebrow {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #999;
+  margin: 0 0 1.25rem;
+}
+
+.circuit-statement-text {
+  font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+  line-height: 1.5;
+  font-weight: 500;
+  max-width: 880px;
+  margin: 0;
+}
+
+/* ================= NUMBERED SECTIONS ================= */
+.circuit-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem 0;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.circuit-section-head {
+  position: sticky;
+  top: 2rem;
+}
+
+.circuit-num {
+  display: block;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #bbb;
+  margin-bottom: 0.6rem;
+}
+
+.circuit-section-head h2 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.circuit-section-body p {
+  font-size: 1.02rem;
+  line-height: 1.8;
+  color: #333;
+  margin: 0 0 1.4rem;
+  max-width: 660px;
+}
+
+.circuit-section-body p:last-child {
+  margin-bottom: 0;
+}
+
+.circuit-note {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #888;
+  margin-top: 1.5rem !important;
+}
+
+/* ================= LEDGER ROWS (The Teams) ================= */
+.circuit-ledger {
+  border-top: 1px solid #111;
+}
+
+.circuit-row {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 1.5rem;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid #e5e5e5;
+  align-items: baseline;
+  transition: padding-left 0.2s ease;
+}
+
+.circuit-row:hover {
+  padding-left: 0.75rem;
+}
+
+.circuit-row-num {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #bbb;
+}
+
+.circuit-row h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+}
+
+.circuit-row-tag {
+  display: block;
+  font-family: 'Courier New', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #999;
+  margin-bottom: 0.6rem;
+}
+
+.circuit-row p {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: #555;
+  margin: 0 0 0.6rem;
+}
+
+.circuit-row p:last-child {
+  margin-bottom: 0;
+}
+
+/* ================= INFO ROWS (dt/dd) ================= */
+.circuit-info-rows {
+  border-top: 1px solid #111;
+  margin-bottom: 2.5rem;
+}
+
+.circuit-info-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.circuit-info-row dt {
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #999;
+}
+
+.circuit-info-row dd {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* ================= SCHEDULE TABLE (circuit stops) ================= */
+.circuit-stops {
+  border-top: 1px solid #111;
+  margin-top: 0.5rem;
+}
+
+.circuit-stop {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: 1.5rem;
+  align-items: baseline;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.circuit-stop-num {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #bbb;
+}
+
+.circuit-stop-city {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.circuit-stop-date {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #666;
+  white-space: nowrap;
+}
+
+/* ================= DARK SHOWCASE BAND (gear) ================= */
+.circuit-dark {
+  background: #0d0d0f;
+  color: #fff;
+  margin-top: 5.5rem;
+  padding: 5.5rem 1.5rem;
+}
+
+.circuit-dark-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.circuit-dark .circuit-num {
+  color: #555;
+}
+
+.circuit-dark-head {
+  max-width: 620px;
+  margin-bottom: 2.5rem;
+}
+
+.circuit-dark h2 {
+  font-size: clamp(1.9rem, 3.4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  margin: 0.6rem 0 1rem;
+}
+
+.circuit-dark-lead {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #bbb;
+  margin: 0;
+}
+
+.circuit-chips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.circuit-chip {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 1rem 1.1rem;
+  color: #fff;
+}
+
+.circuit-dark-note {
+  font-size: 0.9rem;
+  color: #888;
+  margin: 2rem 0 0;
+}
+
+/* ================= TRAINING GRID (3 columns) ================= */
+.circuit-training-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border: 1px solid #111;
+  margin-top: 0.5rem;
+}
+
+.circuit-training-block {
+  padding: 2rem;
+}
+
+.circuit-training-block + .circuit-training-block {
+  border-left: 1px solid #e5e5e5;
+}
+
+.circuit-training-block h3 {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #999;
+  margin: 0 0 1.1rem;
+}
+
+.circuit-training-block ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.circuit-training-block li {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.circuit-training-block li:last-child {
+  border-bottom: none;
+}
+
+/* ================= CHECKLIST ================= */
+.circuit-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem 2rem;
+}
+
+.circuit-checklist li {
+  position: relative;
+  padding: 0.7rem 0 0.7rem 1.6rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.circuit-checklist li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #999;
+  font-weight: 700;
+}
+
+/* ================= FEE PANEL ================= */
+.circuit-fee-panel {
+  border: 1px solid #111;
+  padding: 2.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.circuit-fee-label {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #999;
+  margin: 0 0 0.75rem;
+}
+
+.circuit-fee-amount {
+  font-size: clamp(2.6rem, 5vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.5rem;
+}
+
+.circuit-fee-amount span {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #888;
+  margin-left: 0.5rem;
+}
+
+.circuit-fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.circuit-fee-table td {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 1rem;
+}
+
+.circuit-fee-table td:first-child {
+  color: #555;
+}
+
+.circuit-fee-table td:last-child {
+  text-align: right;
+  font-weight: 700;
+}
+
+.circuit-fee-note {
+  font-size: 0.92rem;
+  color: #666;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ================= AWARDS-STYLE GRID (travel) ================= */
+.circuit-travel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border: 1px solid #111;
+  margin-top: 0.5rem;
+}
+
+.circuit-travel-block {
+  padding: 2rem;
+}
+
+.circuit-travel-block + .circuit-travel-block {
+  border-left: 1px solid #e5e5e5;
+}
+
+.circuit-travel-block h3 {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #999;
+  margin: 0 0 1.1rem;
+}
+
+.circuit-travel-block ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.circuit-travel-block li {
+  font-size: 0.93rem;
+  line-height: 1.55;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.circuit-travel-block li:last-child {
+  border-bottom: none;
+}
+
+/* ================= CLOSER (dark) ================= */
+.circuit-closer {
+  background: #0d0d0f;
+  color: #fff;
+  margin-top: 5.5rem;
+  padding: 6rem 1.5rem;
+  text-align: center;
+}
+
+.circuit-closer-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.circuit-closer-eyebrow {
+  font-family: 'Courier New', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #888;
+  margin: 0 0 1.25rem;
+}
+
+.circuit-closer h2 {
+  font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.25rem;
+}
+
+.circuit-closer p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #bbb;
+  margin: 0 0 2.5rem;
+}
+
+.circuit-closer-tagline {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 2.5rem 0 0 !important;
+}
+
+.circuit-cta-btn {
+  display: inline-block;
+  background: #fff;
+  color: #111;
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 1.15rem 2.75rem;
+  border: 2px solid #fff;
+  transition: all 0.2s ease;
+}
+
+.circuit-cta-btn:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.circuit-back-link {
+  display: block;
+  text-align: center;
+  padding: 3rem 1.5rem 5rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #666;
+  text-decoration: none;
+}
+
+.circuit-back-link:hover {
+  color: #111;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .circuit-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .circuit-hero-inner {
+    margin-left: 0;
+    max-width: 100%;
+    padding-top: 3.5rem;
+  }
+
+  .circuit-hero-photo {
+    height: 420px;
+    min-height: 0;
+    order: -1;
+  }
+
+  .circuit-section {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    padding-top: 3.5rem;
+  }
+
+  .circuit-section-head {
+    position: static;
+  }
+
+  .circuit-row {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  .circuit-row-num {
+    order: -1;
+  }
+
+  .circuit-training-grid,
+  .circuit-travel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .circuit-training-block + .circuit-training-block,
+  .circuit-travel-block + .circuit-travel-block {
+    border-left: none;
+    border-top: 1px solid #e5e5e5;
+  }
+
+  .circuit-chips {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .circuit-checklist {
+    grid-template-columns: 1fr;
+  }
+
+  .circuit-info-row {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  .circuit-stop {
+    grid-template-columns: 36px 1fr;
+  }
+
+  .circuit-stop-date {
+    grid-column: 2;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 600px) {
+  .circuit-hero-inner {
+    padding: 3rem 1.25rem 2.5rem;
+  }
+
+  .circuit-hero-meta > div {
+    flex: 1 1 100%;
+    padding: 0.9rem 0;
+  }
+
+  .circuit-hero-meta > div + div {
+    padding-left: 0;
+    border-left: none;
+    border-top: 1px solid #e5e5e5;
+  }
+
+  .circuit-chips {
+    grid-template-columns: 1fr;
+  }
+
+  .circuit-fee-panel {
+    padding: 1.75rem;
+  }
+}

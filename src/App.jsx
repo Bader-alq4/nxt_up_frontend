@@ -28,9 +28,7 @@ import ClubTeams from './pages/ClubTeams/ClubTeams';
 import SpringBoys from './pages/ClubTeams/Spring-Boys';
 import SpringGirls from './pages/ClubTeams/Spring-Girls';
 import SpringTryouts from './pages/ClubTeams/Spring-Tryouts';
-import FallBoys from './pages/ClubTeams/Fall-Boys';
-import FallGirls from './pages/ClubTeams/Fall-Girls';
-import FallTryouts from './pages/ClubTeams/Fall-Tryouts';
+import CircuitTeams from './pages/ClubTeams/Circuit-Teams';
 
 // Auth Pages
 import Login from './pages/Login';
@@ -100,12 +98,13 @@ function AppWrapper() {
           <Route path="/testimonials" element={<Testimonials />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/ClubTeams" element={<ClubTeams />} />
-          <Route path="/ClubTeams/Fall-Boys" element={<FallBoys />} />
-          <Route path="/ClubTeams/Fall-Girls" element={<FallGirls />} />
-          <Route path="/ClubTeams/Fall-Tryouts" element={<FallTryouts />} />
+          <Route path="/ClubTeams/Fall-Boys" element={<Navigate to="/ClubTeams/Spring-Boys" replace />} />
+          <Route path="/ClubTeams/Fall-Girls" element={<Navigate to="/ClubTeams/Spring-Girls" replace />} />
+          <Route path="/ClubTeams/Fall-Tryouts" element={<Navigate to="/ClubTeams/Spring-Tryouts" replace />} />
           <Route path="/ClubTeams/Spring-Boys" element={<SpringBoys />} />
           <Route path="/ClubTeams/Spring-Girls" element={<SpringGirls />} />
           <Route path="/ClubTeams/Spring-Tryouts" element={<SpringTryouts />} />
+          <Route path="/ClubTeams/Circuit-Teams" element={<CircuitTeams />} />
           <Route path="/WinterProgramming" element={<WinterProgramming />} />
           <Route path="/RunClub" element={<RunClub />} />
           <Route path="/Training" element={<Navigate to="/RunClub" replace />} />
@@ -151,7 +150,7 @@ function AppWrapper() {
           />
           <Route
             path="/tryout-information"
-            element={<FallTryouts />}
+            element={<SpringTryouts />}
           />
           <Route
             path="/admin"

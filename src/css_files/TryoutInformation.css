@@ -46,11 +46,18 @@
 
 .tryout-hero h1 {
   max-width: 680px;
-  font-size: clamp(3.6rem, 7vw, 6.4rem);
+  font-size: 3rem;
   font-weight: 800;
   line-height: 0.92;
   margin: 0 0 1.4rem;
   letter-spacing: 0;
+  white-space: nowrap;
+}
+
+@media (min-width: 901px) and (max-width: 1300px) {
+  .tryout-hero h1 {
+    font-size: 2.3rem;
+  }
 }
 
 .hero-subtitle {
@@ -278,7 +285,10 @@
   letter-spacing: -0.01em;
 }
 
-.schedule-container {
+/* ===============================
+   GENDER SCHEDULE (Boys left, Girls right - never mixed)
+================================ */
+.gender-schedule {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 3rem;
@@ -286,7 +296,7 @@
   margin: 0 auto 3rem;
 }
 
-.schedule-group {
+.gender-column {
   background: #ffffff;
   border-radius: 12px;
   padding: 2rem;
@@ -294,12 +304,12 @@
   border-top: 4px solid #ddd;
 }
 
-.schedule-group.girls {
-  border-top-color: #be185d;
+.gender-column.boys-column {
+  border-top-color: #0284c7;
 }
 
-.schedule-group.boys {
-  border-top-color: #0284c7;
+.gender-column.girls-column {
+  border-top-color: #be185d;
 }
 
 .gender-badge {
@@ -311,7 +321,7 @@
   padding: 0.3rem 0.75rem;
   border-radius: 50px;
   color: #fff;
-  margin-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
 }
 
 .gender-badge.girls {
@@ -322,61 +332,37 @@
   background: #0284c7;
 }
 
-.group-label {
-  font-size: 1.4rem;
+.tryout-slot + .tryout-slot {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.slot-age {
+  font-size: 1.3rem;
   font-weight: 700;
-  margin-bottom: 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 2px solid #f0f0f0;
+  color: #111;
+  margin-bottom: 0.6rem;
 }
 
-.schedule-items {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
+.slot-date {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.3rem;
 }
 
-.schedule-item {
-  padding: 1.25rem;
-  background: #fafafa;
-  border-radius: 8px;
-  transition: background 0.2s ease;
-}
-
-.schedule-item:hover {
-  background: #f5f5f5;
-}
-
-.item-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 0.75rem;
-}
-
-.age-group {
-  font-size: 1.1rem;
+.slot-time {
+  font-size: 1.15rem;
   font-weight: 600;
-  color: #111;
-}
-
-.court-info {
-  font-size: 0.85rem;
-  color: #666;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.item-time {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #111;
+  color: #444;
   margin-bottom: 0.5rem;
 }
 
-.item-location {
-  font-size: 0.95rem;
-  color: #666;
+.slot-location {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #333;
 }
 
 .arrival-reminder {
@@ -834,7 +820,7 @@
     justify-self: center;
   }
 
-  .schedule-container {
+  .gender-schedule {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
@@ -867,7 +853,8 @@
   }
 
   .tryout-hero h1 {
-    font-size: 2.5rem;
+    font-size: 1.85rem;
+    white-space: nowrap;
   }
 
   .hero-images-layout {
@@ -891,7 +878,7 @@
     padding: 1.5rem;
   }
 
-  .schedule-group {
+  .gender-column {
     padding: 1.5rem;
   }
 
@@ -901,7 +888,7 @@
     font-size: 1.6rem;
   }
 
-  .item-time {
+  .slot-time {
     font-size: 1.3rem;
   }
 

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import '../css_files/AnnouncementBar.css';
 
-const STORAGE_KEY = 'nuh-announcement-fall2026-dismissed';
+const STORAGE_KEY = 'nuh-announcement-spring2027-dismissed';
 
 export default function AnnouncementBar() {
   const [visible, setVisible] = useState(false);
@@ -30,8 +30,8 @@ export default function AnnouncementBar() {
 
   return (
     <div className="announcement-bar">
-      <Link to="/ClubTeams/Fall-Tryouts" className="announcement-content">
-        <span className="announcement-label">Fall 2026 Tryouts</span>
+      <Link to="/ClubTeams/Spring-Tryouts" className="announcement-content">
+        <span className="announcement-label">Spring 2027 Tryouts</span>
         <span className="announcement-divider" aria-hidden="true">·</span>
         <span className="announcement-text">Registration Open</span>
         <span className="announcement-cta">Register</span>

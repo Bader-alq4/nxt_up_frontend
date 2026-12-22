@@ -285,7 +285,7 @@ export default function RunClub() {
             your spot.
           </p>
 
-          <a href={SIGNUP_URL} className="xrc-register-btn" target="_blank" rel="noopener noreferrer">
+          <a href={SIGNUP_URL} className="rc-register-btn" target="_blank" rel="noopener noreferrer">
             Register Now
           </a>
 

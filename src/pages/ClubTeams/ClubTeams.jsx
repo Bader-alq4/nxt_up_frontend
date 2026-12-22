@@ -19,21 +19,21 @@ export default function ClubTeams() {
 
         {/* HERO */}
         <section className="program-section">
-          <span className="program-eyebrow">Fall 2026</span>
+          <span className="program-eyebrow">Spring 2027</span>
           <h1 style={{ fontSize: '3rem', fontWeight: 600, lineHeight: 1.15, margin: '0 0 1.5rem' }}>
-            Continue What's Next.
+            Setting The New Standard.
           </h1>
           <p className="program-lead">
-            The Spring/Summer club season may be over, but your development doesn't have to
-            be. The Next Up Hoops Fall Program is designed to bridge the gap between the
-            Spring/Summer club season and the school basketball season, providing athletes
-            with the opportunity to continue training, competing, and improving in a
-            structured, competitive environment.
+            As Next Up Hoops enters its fourth year of operations, our Boys and Girls club team
+            programs are built to give athletes the structure, coaching, competition, and
+            support to take their game further. The Spring/Summer 2027 season is designed
+            around purposeful development and meaningful competition, with a four-tournament
+            schedule, consistent weekly training, and a complete team experience.
           </p>
           <p className="program-lead">
-            Whether you're preparing for your school season, looking to continue developing
-            your game, or simply want to stay active throughout the Fall, our program is built
-            to help athletes continue progressing while enjoying the game they love.
+            Whether you're looking to compete at a high level, continue developing your game,
+            or find your place in a team built around growth, our programs are designed to help
+            athletes take the next step.
           </p>
           <p style={{ fontWeight: 600, letterSpacing: '0.02em' }}>What's Next Is Earned.</p>
         </section>
@@ -64,14 +64,14 @@ export default function ClubTeams() {
         <section className="program-section">
           <h2>Why Next Up?</h2>
           <p>
-            At Next Up Hoops, we believe development doesn't stop when one season ends. Our
-            Fall Program combines structured weekly training, meaningful competition,
-            experienced coaching, professional media, and a positive team environment to
-            create an experience that goes beyond a typical basketball program.
+            At Next Up Hoops, our Boys and Girls club team programs combine structured weekly
+            training, meaningful competition, experienced coaching, professional media, and a
+            positive team environment to create an experience that goes beyond a typical
+            basketball program.
           </p>
           <p>
-            Every detail is designed to help athletes continue improving while preparing for a
-            successful school basketball season.
+            Every detail is designed to help athletes continue improving while competing at a
+            high level throughout the Spring/Summer season.
           </p>
         </section>
 
@@ -102,9 +102,8 @@ export default function ClubTeams() {
         <section className="program-section">
           <h2>Next Up Studios</h2>
           <p>
-            Media has always been an important part of the Next Up Hoops experience.
-            Beginning this Fall, all media operations will be led by Next Up Studios, our
-            dedicated in-house media team.
+            Media has always been an important part of the Next Up Hoops experience. All media
+            operations are led by Next Up Studios, our dedicated in-house media team.
           </p>
           <p>Throughout the season, athletes can expect:</p>
           <ul className="simple-list">
@@ -121,42 +120,43 @@ export default function ClubTeams() {
           </p>
         </section>
 
-        {/* FALL PROGRAMS */}
+        {/* PROGRAMS */}
         <section className="program-section">
-          <h2>Fall Programs</h2>
+          <h2>Our Programs</h2>
           <div className="hub-cards">
-            <Link to="/ClubTeams/Fall-Boys" className="hub-card">
-              <h3>Boys Fall Program</h3>
-              <p>U13 • U14 • U15 • U16 • U17 • U18</p>
+            <Link to="/ClubTeams/Spring-Boys" className="hub-card">
+              <h3>Boys Spring / Summer Program</h3>
+              <p>Spring 2027 • U13 • U14 • U15 • U16 • U17 • U18</p>
               <p>
-                Continue developing through weekly practices, competitive scrimmages,
-                tournament play, and experienced coaching while preparing for the upcoming
-                school basketball season.
+                A four-tournament season across Edmonton and Calgary, with consistent weekly
+                training and a complete team experience for athletes serious about improving
+                and competing.
               </p>
               <span className="hub-card-arrow">View Boys Program →</span>
             </Link>
 
-            <Link to="/ClubTeams/Fall-Girls" className="hub-card">
-              <h3>Girls Fall Program</h3>
-              <p>U15 • U16 • U17 • U18</p>
+            <Link to="/ClubTeams/Spring-Girls" className="hub-card">
+              <h3>Girls Spring / Summer Program</h3>
+              <p>Spring 2027 • U13 • U14 • U15 • U16 • U17 • U18</p>
               <p>
-                Continue developing in a competitive, positive, and supportive environment
-                while preparing for the upcoming school basketball season.
+                A four-tournament season across Edmonton, Calgary, and Sylvan Lake, with
+                consistent weekly training and a complete team experience in a competitive,
+                supportive environment.
               </p>
               <span className="hub-card-arrow">View Girls Program →</span>
             </Link>
-          </div>
-        </section>
 
-        {/* FALL TRYOUTS */}
-        <section className="program-section">
-          <h2>Fall Tryouts</h2>
-          <p>
-            Every athlete interested in participating in the Fall Program is required to
-            attend the Fall 2026 Tryouts. Our multi-step evaluation process provides every
-            athlete with multiple opportunities to earn their place within the Next Up Hoops
-            program.
-          </p>
+            <Link to="/ClubTeams/Circuit-Teams" className="hub-card">
+              <h3>2027 Circuit Teams</h3>
+              <p>Debut Season • 15U &amp; 17U Boys</p>
+              <p>
+                Our first dedicated circuit teams — three weekly practices and four US
+                tournament stops, including the Uncle Drew Circuit, for athletes ready to
+                compete at a higher level.
+              </p>
+              <span className="hub-card-arrow">View Circuit Teams →</span>
+            </Link>
+          </div>
         </section>
 
       </div>

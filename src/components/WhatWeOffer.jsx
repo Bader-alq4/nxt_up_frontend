@@ -16,15 +16,15 @@ export default function WhatWeOffer() {
   const featuredPathways = [
     {
       label: 'Season Teams',
-      title: 'Spring & Fall Teams',
+      title: 'Spring Club Teams',
       text: 'Structured boys and girls programs with practices, tournaments, coaching, media coverage, and clear expectations for families.',
       to: '/ClubTeams',
     },
     {
       label: 'Elite Pathway',
-      title: 'Spring/Summer Circuit Teams',
-      text: 'A future selective Spring/Summer travel team option built around multiple high-level tournament and showcase stops.',
-      to: '/development',
+      title: '2027 Circuit Teams',
+      text: 'A selective travel team option for 15U and 17U boys, built around weekly training and four US tournament stops.',
+      to: '/ClubTeams/Circuit-Teams',
     },
   ];
 
@@ -96,9 +96,9 @@ export default function WhatWeOffer() {
             <span className="offer-card-label">Team Pathways</span>
             <h3>Year-round programs with standards.</h3>
             <p>
-              From spring and fall teams to future Spring/Summer circuit teams, athletes get
-              organized coaching, meaningful competition, clear communication, and a pathway
-              built around the level they are preparing for.
+              From Spring club teams to our new Circuit Teams pathway, athletes get organized
+              coaching, meaningful competition, clear communication, and a pathway built around
+              the level they are preparing for.
             </p>
             <div className="offer-pathway-list">
               {featuredPathways.map((item) => (
