@@ -33,10 +33,20 @@ const tournamentCards = [
   {
     season: 'Spring',
     title: 'Next Up Spring Invitational',
-    status: 'Coming Soon',
-    text: 'Our spring event is still being built. We will share the full details once the event plan is ready.',
+    status: 'May 14-16, 2027',
+    text: 'A bigger stage and a new standard. Three days, eight divisions, and a Saturday Night All-Star Showcase in Edmonton.',
     to: '/Tournaments/Spring-Invitational',
   },
+];
+
+const springTickerItems = [
+  '8 Divisions',
+  '3 Tournament Days',
+  '4 Game Guarantee',
+  'Certified Officials',
+  'Covered by Next Up Studios',
+  'Championship Sunday',
+  'Invitation Only',
 ];
 
 const tickerItems = [
@@ -128,22 +138,503 @@ export function SpringInvitational() {
 
   return (
     <motion.div
-      className="inv-page spring-coming-page"
+      className="inv-page"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.4 }}
     >
-      <section className="spring-coming">
-        <p className="inv-eyebrow">Next Up Spring Invitational</p>
-        <h1>Coming Soon</h1>
-        <p>
-          Details for the Next Up Spring Invitational are still being finalized. We will
-          post the full event information here when everything is ready.
+
+      {/* ================= HERO ================= */}
+      <header className="inv-hero">
+        <div className="inv-hero-inner">
+          <p className="inv-eyebrow">The Inaugural</p>
+          <h1 className="inv-title">
+            Next Up<br />
+            <span>Spring Invitational</span>
+          </h1>
+
+          <p className="inv-hero-lead">
+            A bigger stage. A new standard. Three days, eight divisions, and one
+            weekend to make your mark.
+          </p>
+
+          <div className="inv-hero-meta">
+            <div>
+              <span className="inv-meta-label">Dates</span>
+              <span>May 14–16, 2027</span>
+            </div>
+            <div>
+              <span className="inv-meta-label">Location</span>
+              <span>Edmonton, Alberta</span>
+            </div>
+            <div>
+              <span className="inv-meta-label">Format</span>
+              <span>Invitation Only</span>
+            </div>
+          </div>
+        </div>
+
+      </header>
+
+      <div className="inv-hero-photo-banner">
+        <img
+          src="https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_1600/v1797960595/cool-dunk_ig9fpg.jpg"
+          alt="Next Up Hoops athlete finishing a dunk"
+          loading="lazy"
+        />
+        <div className="inv-hero-photo-banner-overlay" aria-hidden="true" />
+        <div className="inv-hero-tag">The Inaugural · May 2027</div>
+      </div>
+
+      {/* ================= TICKER ================= */}
+      <div className="inv-ticker" aria-hidden="true">
+        <div className="inv-ticker-track">
+          {[...springTickerItems, ...springTickerItems].map((item, i) => (
+            <span key={i}>{item} ·</span>
+          ))}
+        </div>
+      </div>
+
+      {/* ================= CREDIBILITY STATEMENT ================= */}
+      <section className="inv-statement">
+        <p className="inv-statement-eyebrow">A bigger stage. A new standard.</p>
+        <p className="inv-statement-text">
+          Following a Fall Invitational that brought together 50 teams, Next Up Hoops
+          is introducing its inaugural Spring Invitational. Built on a larger scale,
+          the event brings competitive boys' and girls' programs together for three
+          days of basketball, athlete recognition, and a tournament experience
+          designed to bring the basketball community together.
         </p>
-        <Link className="tourney-card-link" to="/Tournaments">
-          Back to Tournaments
-        </Link>
       </section>
+
+      {/* ================= 01 THE EVENT ================= */}
+      <section className="inv-section">
+        <div className="inv-section-head">
+          <span className="inv-num">01</span>
+          <h2>The Event</h2>
+        </div>
+        <div className="inv-section-body">
+          <p>
+            The Next Up Spring Invitational brings together competitive basketball
+            programs from across the region for a three-day tournament experience.
+          </p>
+          <p>
+            With eight divisions and a four-game guarantee, the event is designed
+            to provide meaningful competition and opportunities for athletes to be
+            recognized throughout the weekend. From the opening games to
+            Championship Sunday, every matchup is an opportunity to compete,
+            perform, and earn recognition.
+          </p>
+
+          <div className="inv-callout">
+            <p>
+              The Spring Invitational is an invitation-only event, bringing together
+              competitive programs that value development, preparation, and
+              meaningful competition. Programs interested in participating are
+              encouraged to contact our tournament team to inquire about an
+              invitation.
+            </p>
+            <a href="mailto:invitational@nextuphoops.ca?subject=Next%20Up%20Spring%20Invitational%20-%20Request%20an%20Invitation">
+              Request an Invitation
+            </a>
+          </div>
+
+          {/* Placeholder: swap for official tournament photography when available */}
+          <div className="inv-split-photo">
+            <img
+              src="https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_1200/v1797960595/girl-shooting_r1rqht.jpg"
+              alt="Next Up Hoops athlete shooting over a defender"
+              loading="lazy"
+            />
+            <div className="inv-photo-credit">A bigger stage, a new standard</div>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= STATS BAND ================= */}
+      <div className="inv-stats">
+        <div className="inv-stats-inner" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
+          <div className="inv-stat">
+            <strong>8</strong>
+            <span>Divisions</span>
+          </div>
+          <div className="inv-stat">
+            <strong>3</strong>
+            <span>Tournament Days</span>
+          </div>
+          <div className="inv-stat">
+            <strong>4</strong>
+            <span>Game Guarantee</span>
+          </div>
+        </div>
+      </div>
+
+      {/* ================= 02 DIVISIONS & COMPETITION ================= */}
+      <section className="inv-section">
+        <div className="inv-section-head">
+          <span className="inv-num">02</span>
+          <h2>Divisions &amp; Competition</h2>
+        </div>
+        <div className="inv-section-body">
+          <p>
+            Each division will compete for a championship, with awards presented to
+            the top two teams. Throughout the tournament, standout performances will
+            also be recognized through Player of the Game selections.
+          </p>
+
+          <div className="inv-div-group">Boys Divisions</div>
+          <div className="inv-division-chips">
+            <span className="inv-division-chip">U13 Boys</span>
+            <span className="inv-division-chip">U15 Boys</span>
+            <span className="inv-division-chip">U16 Boys</span>
+            <span className="inv-division-chip">U17 Boys</span>
+            <span className="inv-division-chip">U18 Boys</span>
+          </div>
+
+          <div className="inv-div-group">Girls Divisions</div>
+          <div className="inv-division-chips">
+            <span className="inv-division-chip">U13 Girls</span>
+            <span className="inv-division-chip">U15 Girls</span>
+            <span className="inv-division-chip">U18 Girls</span>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= 03 TOURNAMENT VENUE ================= */}
+      <section className="inv-section">
+        <div className="inv-section-head">
+          <span className="inv-num">03</span>
+          <h2>Tournament Venue</h2>
+        </div>
+        <div className="inv-section-body">
+          <p>
+            All tournament games will take place at The Centers North - Sports
+            Complex, serving as the single venue for the Spring Invitational.
+            Having every game at one location creates a more convenient
+            experience for players, coaches, and families, who can follow the
+            tournament and watch other divisions compete without travelling
+            anywhere else.
+          </p>
+          <p>
+            Venue assignments, schedules, parking information, and team check-in
+            details will be provided to participating teams before the event.
+          </p>
+
+          <dl className="inv-info-rows">
+            <div className="inv-info-row">
+              <dt>Venue</dt>
+              <dd>The Centers North - Sports Complex</dd>
+            </div>
+            <div className="inv-info-row">
+              <dt>Location</dt>
+              <dd>Edmonton, Alberta</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      {/* ================= 04 CHAMPIONSHIP SUNDAY & AWARDS ================= */}
+      <section className="inv-section">
+        <div className="inv-section-head">
+          <span className="inv-num">04</span>
+          <h2>Championship Sunday &amp; Awards</h2>
+        </div>
+        <div className="inv-section-body">
+          <p>
+            Sunday, May 16, brings the tournament to its conclusion with championship
+            games across all eight divisions. From the opening round to the final
+            game, the weekend recognizes the teams and athletes who earn their place
+            at the top.
+          </p>
+          <div className="inv-awards-grid">
+            <div className="inv-award-block">
+              <h3>Team Awards</h3>
+              <ul>
+                <li><strong>Division champions:</strong> championship awards for the top two teams</li>
+              </ul>
+            </div>
+            <div className="inv-award-block">
+              <h3>Individual Honors</h3>
+              <ul>
+                <li>Championship Game MVP award, every division</li>
+                <li>Player of the Game selections throughout the weekend</li>
+              </ul>
+            </div>
+          </div>
+          <p style={{ marginTop: '2rem' }}>
+            Each division championship includes dedicated scorekeepers provided by
+            tournament staff, so coaches can focus on coaching all the way to the
+            final buzzer.
+          </p>
+
+          <div className="inv-split-photo">
+            <img
+              src="https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_1200/v1797961342/_B8A7163_coslgy.jpg"
+              alt="Next Up Hoops athlete receiving an award with coaches"
+              loading="lazy"
+            />
+            <div className="inv-photo-credit">Recognition all weekend long</div>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= 05 COACHES, SCOUTS & MEDIA ================= */}
+      <section className="inv-section">
+        <div className="inv-section-head">
+          <span className="inv-num">05</span>
+          <h2>Coaches, Scouts &amp; Media</h2>
+        </div>
+        <div className="inv-section-body">
+          <p>
+            The Spring Invitational provides multiple opportunities to evaluate
+            athletes throughout the weekend, including Friday tournament games,
+            Saturday competition, and Championship Sunday.
+          </p>
+          <p>
+            Next Up Studios provides dedicated media coverage throughout the
+            weekend, capturing the competition, standout performances, and
+            atmosphere across the event. Coverage includes tournament photography
+            and game-day content, highlights, championship highlights, and event
+            recaps and social media features.
+          </p>
+
+          <div className="inv-callout">
+            <p>
+              Coaches and scouts interested in attending can contact our tournament
+              team to request an event information package, including participating
+              teams, divisions, venue information, and schedules. Please include
+              your name, organization, and coaching or scouting role when reaching
+              out. Attendance does not guarantee recruitment, scholarships, or future
+              opportunities.
+            </p>
+            <a href="mailto:invitational@nextuphoops.ca?subject=Next%20Up%20Spring%20Invitational%20-%20Coach%20or%20Scout%20Inquiry">
+              Request Event Information
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= 06 TEAM PACKAGE & EVENT SUPPORT ================= */}
+      <section className="inv-section">
+        <div className="inv-section-head">
+          <span className="inv-num">06</span>
+          <h2>Team Package &amp; Event Support</h2>
+        </div>
+        <div className="inv-section-body">
+          <p>Each participating team will receive an event package including:</p>
+          <div className="inv-ledger">
+            <div className="inv-row">
+              <span className="inv-row-num">1.</span>
+              <h3>Tournament Schedules &amp; Info</h3>
+              <p>Full schedules and event information for every team.</p>
+            </div>
+            <div className="inv-row">
+              <span className="inv-row-num">2.</span>
+              <h3>Venue &amp; Check-In Details</h3>
+              <p>Venue assignments, parking, and check-in details.</p>
+            </div>
+            <div className="inv-row">
+              <span className="inv-row-num">3.</span>
+              <h3>Rules &amp; Updates</h3>
+              <p>Tournament rules and operational updates shared with every program.</p>
+            </div>
+            <div className="inv-row">
+              <span className="inv-row-num">4.</span>
+              <h3>Scorekeeper Wristbands</h3>
+              <p>Two wristbands per team for designated volunteer scorekeepers.</p>
+            </div>
+            <div className="inv-row">
+              <span className="inv-row-num">5.</span>
+              <h3>Player of the Game Shirts</h3>
+              <p>Tournament recognition for standout performances, every game.</p>
+            </div>
+            <div className="inv-row">
+              <span className="inv-row-num">6.</span>
+              <h3>Championship Sunday Scorekeepers</h3>
+              <p>Dedicated scorekeepers provided by tournament staff for every Championship Sunday game.</p>
+            </div>
+          </div>
+          <p style={{ marginTop: '2rem' }}>
+            The weekend will also feature sponsor activations, giveaways, and fan
+            engagement opportunities, bringing together athletes, families,
+            spectators, and community partners both on and off the court.
+          </p>
+
+          {/* Placeholder: add team package / sponsor activation photography once available */}
+          <div className="inv-split-photo">
+            <img
+              src="https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_1200/v1797960595/fans-celebrate_qgjbec.jpg"
+              alt="Fans celebrating courtside"
+              loading="lazy"
+            />
+            <div className="inv-photo-credit">Fans, giveaways, and game-day energy</div>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= 07 TEAM ENTRY & REGISTRATION ================= */}
+      <section className="inv-section">
+        <div className="inv-section-head">
+          <span className="inv-num">07</span>
+          <h2>Team Entry &amp; Registration</h2>
+        </div>
+        <div className="inv-section-body">
+          <p className="inv-reg-intro">
+            Team entry is offered through three registration pricing periods. Early
+            entry means better value, so earlier is better.
+          </p>
+          <ul className="inv-fees">
+            <li>
+              <span className="inv-fee-label">Early Entry</span>
+              <span className="inv-fee-dates">through February 28, 2027</span>
+              <span className="inv-fee-amount">$725 + GST</span>
+            </li>
+            <li>
+              <span className="inv-fee-label">Standard</span>
+              <span className="inv-fee-dates">March 1–31, 2027</span>
+              <span className="inv-fee-amount">$750 + GST</span>
+            </li>
+            <li>
+              <span className="inv-fee-label">Late Entry</span>
+              <span className="inv-fee-dates">April 1–23, 2027</span>
+              <span className="inv-fee-amount">$775 + GST</span>
+            </li>
+          </ul>
+          <p className="inv-reg-note">
+            Registration closes April 23, 2027, or earlier if available divisions
+            fill. Entry is invitation-only and subject to division availability.
+          </p>
+          <div className="inv-cta-wrap">
+            <a
+              className="inv-cta-btn inv-cta-btn-lg"
+              href="mailto:invitational@nextuphoops.ca?subject=Next%20Up%20Spring%20Invitational%20-%20Request%20an%20Invitation"
+            >
+              Request an Invitation
+            </a>
+            <p className="inv-cta-reassure">
+              Programs interested in participating are encouraged to reach out to
+              inquire about an invitation.
+            </p>
+            <a className="inv-cta-email" href="mailto:invitational@nextuphoops.ca">
+              invitational@nextuphoops.ca
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= 08 FAQ ================= */}
+      <section className="inv-section">
+        <div className="inv-section-head">
+          <span className="inv-num">08</span>
+          <h2>Coaches' FAQ</h2>
+        </div>
+        <div className="inv-section-body">
+          <div className="inv-faq-list">
+            <details className="inv-faq-item">
+              <summary>Who is the Spring Invitational open to?</summary>
+              <div className="inv-faq-answer">
+                <p>
+                  We invite competitive club teams, prep programs, basketball
+                  academies, and high-performance programs. The tournament features
+                  eight divisions: Boys U13, U15, U16, U17, and U18, plus Girls U13,
+                  U15, and U18. If your program competes the right way and cares
+                  about how athletes and families experience the weekend, request an
+                  invitation and we will be in touch.
+                </p>
+              </div>
+            </details>
+
+            <details className="inv-faq-item">
+              <summary>Where is it held?</summary>
+              <div className="inv-faq-answer">
+                <p>
+                  All games are hosted at The Centers North - Sports Complex,
+                  over three days from May 14 to 16, 2027, in Edmonton, Alberta.
+                </p>
+              </div>
+            </details>
+
+            <details className="inv-faq-item">
+              <summary>How do we secure a team invitation?</summary>
+              <div className="inv-faq-answer">
+                <p>
+                  The Spring Invitational is an invitation-only event. Contact our
+                  tournament team at invitational@nextuphoops.ca to inquire about an
+                  invitation. Team availability is limited, and all registrations
+                  must be completed by April 23, 2027, unless divisions fill earlier.
+                </p>
+              </div>
+            </details>
+
+            <details className="inv-faq-item">
+              <summary>What does team entry include?</summary>
+              <div className="inv-faq-answer">
+                <p>
+                  Entry includes a team event package with tournament schedules,
+                  venue and check-in details, two volunteer scorekeeper wristbands,
+                  and Player of the Game shirts. Early entry is $725 + GST through
+                  February 28, 2027, then $750 + GST through March 31, and $775 + GST
+                  through the April 23 registration deadline.
+                </p>
+              </div>
+            </details>
+
+            <details className="inv-faq-item">
+              <summary>What happens on Championship Sunday?</summary>
+              <div className="inv-faq-answer">
+                <p>
+                  Championship games are played across all eight divisions, each with
+                  dedicated scorekeepers provided by tournament staff, championship
+                  awards for the top two teams, and a Championship Game MVP award.
+                </p>
+              </div>
+            </details>
+
+            <details className="inv-faq-item">
+              <summary>What kind of media coverage will our athletes receive?</summary>
+              <div className="inv-faq-answer">
+                <p>
+                  Next Up Studios covers the full weekend, including tournament
+                  photography and game-day content, highlights, championship
+                  highlights, and event recaps and social media features.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= CLOSING ================= */}
+      {/* Placeholder: swap for official tournament photography when available */}
+      <div className="inv-closing" style={{ background: '#000' }}>
+        <div
+          aria-hidden="true"
+          style={{
+            position: 'absolute',
+            inset: 0,
+            backgroundImage:
+              'url(https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_1200/v1797961816/_B8A5240_dmgide.jpg)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center 30%',
+            filter: 'blur(35px) brightness(0.5)',
+            transform: 'scale(1.1)',
+          }}
+        />
+        <img
+          src="https://res.cloudinary.com/dahquiy48/image/upload/f_auto,q_auto,w_1200/v1797961816/_B8A5240_dmgide.jpg"
+          alt="Next Up Hoops athlete passing the ball"
+          loading="lazy"
+          style={{ objectFit: 'contain', filter: 'brightness(0.65) contrast(1.1)', position: 'relative' }}
+        />
+        <div className="inv-closing-overlay">
+          <h2>What's Next Is Earned.</h2>
+          <p>
+            Bring your program to Edmonton for a bigger stage, a new standard, and a
+            weekend built around competition and connection.
+          </p>
+        </div>
+      </div>
+
     </motion.div>
   );
 }
