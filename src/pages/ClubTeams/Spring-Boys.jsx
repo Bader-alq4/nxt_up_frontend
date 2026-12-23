@@ -120,9 +120,9 @@ export default function SpringBoys() {
             <p className="option-note">May 14&ndash;16, 2027 | Edmonton, Alberta</p>
             <p>
               Hosted by Next Up Hoops, our Spring Invitational brings teams together for a
-              weekend of competition and community, including Next Up Showcase Night &mdash; an
-              opportunity to celebrate the athletes and the work behind the season with
-              families, coaches, and the wider basketball community.
+              weekend of competition and community, with a four-game guarantee and a
+              championship atmosphere that brings families, coaches, and the wider
+              basketball community together.
             </p>
           </div>
 

@@ -148,7 +148,7 @@ export default function ClubTeams() {
 
             <Link to="/ClubTeams/Circuit-Teams" className="hub-card">
               <h3>2027 Circuit Teams</h3>
-              <p>Debut Season • 15U &amp; 17U Boys</p>
+              <p>Debut Season • 15U &amp; 17U Boys &amp; Girls</p>
               <p>
                 Our first dedicated circuit teams — three weekly practices and four US
                 tournament stops, including the Uncle Drew Circuit, for athletes ready to

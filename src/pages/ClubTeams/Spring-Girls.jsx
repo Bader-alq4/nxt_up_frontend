@@ -135,8 +135,8 @@ export default function SpringGirls() {
             <p className="option-note">May 14&ndash;16, 2027 | Edmonton, Alberta</p>
             <p>
               Hosted by Next Up Hoops, the Spring Invitational brings programs together for a
-              weekend of competitive basketball, including Next Up Showcase Night &mdash; a
-              signature event that brings the spotlight to the athletes and celebrates the
+              weekend of competitive basketball, with a four-game guarantee and a
+              championship atmosphere that brings the spotlight to the athletes and the
               talent and work happening throughout the basketball community.
             </p>
           </div>

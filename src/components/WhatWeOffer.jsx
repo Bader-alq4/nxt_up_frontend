@@ -23,7 +23,7 @@ export default function WhatWeOffer() {
     {
       label: 'Elite Pathway',
       title: '2027 Circuit Teams',
-      text: 'A selective travel team option for 15U and 17U boys, built around weekly training and four US tournament stops.',
+      text: 'A selective travel team option for 15U and 17U boys and girls, built around weekly training and four US tournament stops.',
       to: '/ClubTeams/Circuit-Teams',
     },
   ];

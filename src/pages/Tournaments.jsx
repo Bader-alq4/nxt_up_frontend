@@ -34,7 +34,7 @@ const tournamentCards = [
     season: 'Spring',
     title: 'Next Up Spring Invitational',
     status: 'May 14-16, 2027',
-    text: 'A bigger stage and a new standard. Three days, eight divisions, and a Saturday Night All-Star Showcase in Edmonton.',
+    text: 'A bigger stage and a new standard. Three days, eight divisions, and a four-game guarantee in Edmonton.',
     to: '/Tournaments/Spring-Invitational',
   },
 ];

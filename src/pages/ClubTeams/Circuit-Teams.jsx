@@ -9,7 +9,7 @@ const tickerItems = [
   'LAS VEGAS',
   'MADE HOOPS',
   'NEXT UP HOOPS',
-  '15U & 17U BOYS',
+  '15U & 17U BOYS & GIRLS',
   'DEBUT SEASON 2027',
 ];
 
@@ -26,6 +26,24 @@ const teams = [
   {
     number: '02',
     name: '17U Boys',
+    tag: 'High School',
+    description: [
+      'A competitive environment for high school athletes looking to challenge themselves against strong competition and continue developing their game.',
+      'The program will emphasize advanced skill development, team execution, basketball IQ, and preparation for the demands of higher-level competition.',
+    ],
+  },
+  {
+    number: '03',
+    name: '15U Girls',
+    tag: 'Junior High',
+    description: [
+      'A competitive development environment for junior high athletes ready to take on a more demanding level of preparation and competition.',
+      'The focus will be on building strong individual foundations, developing team concepts, and preparing athletes to compete against established programs on a larger stage.',
+    ],
+  },
+  {
+    number: '04',
+    name: '17U Girls',
     tag: 'High School',
     description: [
       'A competitive environment for high school athletes looking to challenge themselves against strong competition and continue developing their game.',
@@ -173,7 +191,7 @@ export default function CircuitTeams() {
             </div>
             <div>
               <span className="circuit-meta-label">Age Groups</span>
-              <span>15U &amp; 17U Boys</span>
+              <span>15U &amp; 17U Boys &amp; Girls</span>
             </div>
             <div>
               <span className="circuit-meta-label">Program Fee</span>
@@ -222,11 +240,11 @@ export default function CircuitTeams() {
         </div>
         <div className="circuit-section-body">
           <p>
-            Beginning in mid-March, our 15U and 17U boys teams will follow a structured
-            season built around consistent training, live scrimmaging, team preparation,
-            and competition against high-level programs across the United States. The
-            goal is to build teams that are prepared to compete, understand what is
-            expected of them, and represent Next Up Hoops at a high level.
+            Beginning in mid-March, our 15U and 17U boys and girls teams will follow a
+            structured season built around consistent training, live scrimmaging, team
+            preparation, and competition against high-level programs across the United
+            States. The goal is to build teams that are prepared to compete, understand
+            what is expected of them, and represent Next Up Hoops at a high level.
           </p>
 
           <div className="circuit-ledger">
